@@ -1,7 +1,7 @@
 # 📊 Profitability & Sales Analysis (End-to-End Project)
 
 ## 🔗 Live Interactive Dashboard
-**[View the Live Dashboard Here](https://app.powerbi.com/view?r=eyJrIjoiZmM1ZmUxNWMtZTM1Mi00YzI2LTk2MTYtYzdjNTU3MTMzM2RkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)**
+**[View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZmM1ZmUxNWMtZTM1Mi00YzI2LTk2MTYtYzdjNTU3MTMzM2RkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)**
 
 ## 📝 Project Overview
 This project presents an end-to-end Enterprise Data Analysis of a retail company's sales performance. The primary objective is to uncover the root causes of financial bleed and provide data-driven, actionable recommendations to executive management. 
@@ -19,9 +19,15 @@ Despite generating significant revenue, the company was suffering from a negativ
 - **Business Acumen:** Translating raw data into an Executive Action Plan.
 
 ## 📂 Repository Contents
-- `Sales_Data.sql`: Contains all SQL queries used for data extraction, cleaning, and exploratory data analysis (EDA).
-- `sales_data.csv`: The raw dataset used for this analysis.
-- `Profitability-and-Sales-Analysis.pbix`: The complete Power BI project file.
+- `Dashboard/`
+  - `01_Executive_Summary_View.png`
+  - `02_Sales_and_Operations_View.png`
+  - `03_Actionable_Recommendations.png`
+- `Documentation/`
+  - `sales_data.csv`: The raw dataset used for this analysis.
+  - `Profitability-and-Sales-Analysis.pbix`: The complete Power BI project file.
+- `SQL/`
+  - `Sales_Data.sql`: Contains all SQL queries used for data extraction, cleaning, and exploratory data analysis (EDA).
 - `README.md`: Project documentation and executive summary.
 
 ## 💡 Key Executive Insights
@@ -39,12 +45,12 @@ Based on the analysis, the following strategic actions were recommended to the m
 
 ### 1. Executive Summary View
 *(High-level overview of revenue, cost, and overall profit margin)*
-![Executive Summary](01_Executive_Summary_View.png)
+![Executive Summary](Dashboard/01_Executive_Summary_View.png)
 
 ### 2. Sales & Operations Insights
 *(Deep dive into discount distributions and regional performance)*
-![Sales Insights](02_Sales_and_Operations_View.png)
+![Sales Insights](Dashboard/02_Sales_and_Operations_View.png)
 
 ### 3. Action Plan & Recommendations
 *(Executive memo detailing business solutions)*
-![Actionable Recommendations](03_Actionable_Recommendations.png)
+![Actionable Recommendations](Dashboard/03_Actionable_Recommendations.png)
